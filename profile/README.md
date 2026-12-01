@@ -35,6 +35,12 @@ hacer el trámite a mano.
 
 ## Soporte
 
-Las dudas de integración van en las [Discussions](https://github.com/orgs/enrolamiento/discussions), los
-errores de un SDK en los issues de su repositorio y lo de su cuenta a soporte@enrolamiento.cl. Vea
+- **Dudas de integración:** en las [Discussions](https://github.com/orgs/enrolamiento/discussions).
+- **Un error de un SDK:** en los issues de su repositorio; el de Node,
+  [enrolamiento/enrolamiento-node](https://github.com/enrolamiento/enrolamiento-node/issues/new/choose).
+- **Algo de su cuenta:** a soporte@enrolamiento.cl.
+- **Una vulnerabilidad:** en privado, como dice la
+  [política de seguridad](https://github.com/enrolamiento/.github/blob/main/SECURITY.md).
+
+No pegue su APIKey, certificados ni RUT de clientes en un issue ni en una discusión: son públicos. Vea
 [cómo contribuir](https://github.com/enrolamiento/.github/blob/main/CONTRIBUTING.md).

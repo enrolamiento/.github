@@ -8,7 +8,8 @@ la organización que no tengan una propia.
 | Para… | Vaya a… |
 |---|---|
 | Dudas de integración: cómo usar una operación, un webhook o el widget | las [Discussions](https://github.com/orgs/enrolamiento/discussions) de la organización |
-| Un error de un SDK o de un ejemplo | los issues de ese repositorio |
+| Un error de un SDK | los issues del repositorio de ese SDK |
+| Un ejemplo que no funciona | las Discussions: el repositorio de ejemplos no recibe issues |
 | Algo de su cuenta: credenciales, cobros, una certificación o una empresa en particular | **soporte@enrolamiento.cl** |
 | Una vulnerabilidad | la [política de seguridad](https://github.com/enrolamiento/.github/blob/main/SECURITY.md); nunca un issue público |
 
