@@ -8,17 +8,33 @@ hacer el trámite a mano.
 | | |
 |---|---|
 | **Documentación** | [developers.enrolamiento.cl](https://developers.enrolamiento.cl): guías, referencia de cada operación y changelog |
-| **SDK de Node** | [enrolamiento/enrolamiento-node](https://github.com/enrolamiento/enrolamiento-node): la API desde Node y TypeScript, con errores tipados, reintentos y verificación de webhooks. Trae la línea de comandos `enrolamiento`, que prueba su receptor de webhooks en su máquina |
 | **Ejemplos** | [enrolamiento/examples](https://github.com/enrolamiento/examples): código listo para clonar |
+| **Mini ERP** | [examples/node/mini-erp](https://github.com/enrolamiento/examples/tree/main/node/mini-erp): una integración completa, de la sesión del widget de Portabilidad al webhook firmado y la descarga del respaldo |
+| **Comprobar su configuración** | `npx enrolamiento doctor`: revisa la versión de Node, que la API acepte sus credenciales, el reloj y el secreto de los webhooks, sin imprimir ninguna credencial |
 | **Estado del servicio** | [status.enrolamiento.cl](https://status.enrolamiento.cl) |
 | **Sitio** | [www.enrolamiento.cl](https://www.enrolamiento.cl) |
 
+## SDKs oficiales
+
+| Lenguaje | Repositorio | Paquete |
+|---|---|---|
+| Node y TypeScript | [enrolamiento/enrolamiento-node](https://github.com/enrolamiento/enrolamiento-node): errores tipados, reintentos y verificación de webhooks. Trae la línea de comandos `enrolamiento`, que prueba su receptor de webhooks en su máquina | [`enrolamiento`](https://www.npmjs.com/package/enrolamiento) en npm |
+
 ## Empezar
 
-1. Cree su cuenta en [www.enrolamiento.cl](https://www.enrolamiento.cl).
-2. Siga el [Quickstart](https://developers.enrolamiento.cl/docs/quickstart/): de las credenciales a la primera respuesta.
-3. Clone los [ejemplos](https://github.com/enrolamiento/examples) y adáptelos a su sistema.
+1. Cree su cuenta en [www.enrolamiento.cl](https://www.enrolamiento.cl) y copie su usuario y su APIKey de
+   **Mi cuenta › API**.
+2. Con `ENROLAMIENTO_USUARIO` y `ENROLAMIENTO_APIKEY` en el entorno, compruebe su configuración:
+
+   ```sh
+   npx enrolamiento doctor
+   ```
+
+3. Siga el [Quickstart](https://developers.enrolamiento.cl/docs/quickstart/): de las credenciales a la primera respuesta.
+4. Clone los [ejemplos](https://github.com/enrolamiento/examples) y adáptelos a su sistema.
 
 ## Soporte
 
-Para consultas sobre su integración, escriba a soporte@enrolamiento.cl.
+Las dudas de integración van en las [Discussions](https://github.com/orgs/enrolamiento/discussions), los
+errores de un SDK en los issues de su repositorio y lo de su cuenta a soporte@enrolamiento.cl. Vea
+[cómo contribuir](https://github.com/enrolamiento/.github/blob/main/CONTRIBUTING.md).
