@@ -1,5 +1,5 @@
 name: Reportar un error
-description: Un error de un SDK o de un ejemplo de esta organización.
+description: Un error de un SDK de esta organización.
 title: "[Error]: "
 labels: ["bug"]
 body:
@@ -7,13 +7,13 @@ body:
     attributes:
       value: |
         Este issue es público. Para algo de su cuenta escriba a soporte@enrolamiento.cl; para una
-        vulnerabilidad, siga la política de seguridad.
+        vulnerabilidad, siga la [política de seguridad](https://github.com/enrolamiento/.github/blob/main/SECURITY.md).
   - type: input
     id: version-sdk
     attributes:
-      label: Versión del SDK o del ejemplo
-      description: La versión del paquete o el commit del ejemplo.
-      placeholder: "Versión o commit"
+      label: Versión del SDK
+      description: La versión del paquete.
+      placeholder: "Versión"
     validations:
       required: true
   - type: input
