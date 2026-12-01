@@ -1,0 +1,61 @@
+name: Reportar un error
+description: Un error de un SDK o de un ejemplo de esta organización.
+title: "[Error]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este issue es público. Para algo de su cuenta escriba a soporte@enrolamiento.cl; para una
+        vulnerabilidad, siga la política de seguridad.
+  - type: input
+    id: version-sdk
+    attributes:
+      label: Versión del SDK o del ejemplo
+      description: La versión del paquete o el commit del ejemplo.
+      placeholder: "Versión o commit"
+    validations:
+      required: true
+  - type: input
+    id: version-entorno
+    attributes:
+      label: Lenguaje y versión
+      description: El lenguaje o entorno de ejecución y su versión, y el sistema operativo.
+      placeholder: "Lenguaje, versión y sistema operativo"
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      description: El código mínimo o los comandos que muestran el error.
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Qué esperaba
+    validations:
+      required: true
+  - type: textarea
+    id: obtenido
+    attributes:
+      label: Qué obtuvo
+      description: El mensaje o la salida. Quite antes cualquier credencial o dato de un contribuyente.
+    validations:
+      required: true
+  - type: input
+    id: codigo
+    attributes:
+      label: Código del error
+      description: El campo `codigo` del error de la API, si lo hay.
+  - type: checkboxes
+    id: sin-datos-sensibles
+    attributes:
+      label: Datos sensibles
+      options:
+        - label: No incluye credenciales (APIKey, certificados, contraseñas) ni RUT reales de clientes.
+          required: true
