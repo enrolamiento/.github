@@ -19,6 +19,7 @@ hacer el trámite a mano.
 | Lenguaje | Repositorio | Paquete |
 |---|---|---|
 | Node y TypeScript | [enrolamiento/enrolamiento-node](https://github.com/enrolamiento/enrolamiento-node): errores tipados, reintentos y verificación de webhooks. Trae la línea de comandos `enrolamiento`, que prueba su receptor de webhooks en su máquina | [`enrolamiento`](https://www.npmjs.com/package/enrolamiento) en npm |
+| .NET y .NET Framework | [enrolamiento/enrolamiento-dotnet](https://github.com/enrolamiento/enrolamiento-dotnet): un método `…Async` por operación, errores tipados, reintentos y verificación de webhooks. Corre en .NET 8 o más nuevo y en .NET Framework 4.6.2 o más nuevo | [`Enrolamiento`](https://www.nuget.org/packages/Enrolamiento) en NuGet |
 
 ## Empezar
 
@@ -36,8 +37,9 @@ hacer el trámite a mano.
 ## Soporte
 
 - **Dudas de integración:** en las [Discussions](https://github.com/orgs/enrolamiento/discussions).
-- **Un error de un SDK:** en los issues de su repositorio; el de Node,
-  [enrolamiento/enrolamiento-node](https://github.com/enrolamiento/enrolamiento-node/issues/new/choose).
+- **Un error de un SDK:** en los issues de su repositorio:
+  [enrolamiento-node](https://github.com/enrolamiento/enrolamiento-node/issues/new/choose) o
+  [enrolamiento-dotnet](https://github.com/enrolamiento/enrolamiento-dotnet/issues/new/choose).
 - **Algo de su cuenta:** a soporte@enrolamiento.cl.
 - **Una vulnerabilidad:** en privado, como dice la
   [política de seguridad](https://github.com/enrolamiento/.github/blob/main/SECURITY.md).
