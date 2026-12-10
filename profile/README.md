@@ -21,6 +21,7 @@ hacer el trámite a mano.
 | Node y TypeScript | [enrolamiento/enrolamiento-node](https://github.com/enrolamiento/enrolamiento-node): errores tipados, reintentos y verificación de webhooks. Trae la línea de comandos `enrolamiento`, que prueba su receptor de webhooks en su máquina | [`enrolamiento`](https://www.npmjs.com/package/enrolamiento) en npm |
 | .NET y .NET Framework | [enrolamiento/enrolamiento-dotnet](https://github.com/enrolamiento/enrolamiento-dotnet): un método `…Async` por operación, errores tipados, reintentos y verificación de webhooks. Corre en .NET 8 o más nuevo y en .NET Framework 4.6.2 o más nuevo | [`Enrolamiento`](https://www.nuget.org/packages/Enrolamiento) en NuGet |
 | PHP | [enrolamiento/enrolamiento-php](https://github.com/enrolamiento/enrolamiento-php): un método por operación, errores tipados, reintentos y verificación de webhooks. Usa `ext-curl` o su cliente PSR-18, en PHP 8.1 o más nuevo | [`enrolamiento/enrolamiento`](https://packagist.org/packages/enrolamiento/enrolamiento) en Packagist |
+| Python | [enrolamiento/enrolamiento-python](https://github.com/enrolamiento/enrolamiento-python): un método por operación con argumentos con nombre y tipos, errores tipados, reintentos y verificación de webhooks. Sin dependencias, en Python 3.11 o más nuevo | [`enrolamiento`](https://pypi.org/project/enrolamiento/) en PyPI |
 
 ## Empezar
 
@@ -40,8 +41,9 @@ hacer el trámite a mano.
 - **Dudas de integración:** en las [Discussions](https://github.com/orgs/enrolamiento/discussions).
 - **Un error de un SDK:** en los issues de su repositorio:
   [enrolamiento-node](https://github.com/enrolamiento/enrolamiento-node/issues/new/choose),
-  [enrolamiento-dotnet](https://github.com/enrolamiento/enrolamiento-dotnet/issues/new/choose) o
-  [enrolamiento-php](https://github.com/enrolamiento/enrolamiento-php/issues/new/choose).
+  [enrolamiento-dotnet](https://github.com/enrolamiento/enrolamiento-dotnet/issues/new/choose),
+  [enrolamiento-php](https://github.com/enrolamiento/enrolamiento-php/issues/new/choose) o
+  [enrolamiento-python](https://github.com/enrolamiento/enrolamiento-python/issues/new/choose).
 - **Algo de su cuenta:** a soporte@enrolamiento.cl.
 - **Una vulnerabilidad:** en privado, como dice la
   [política de seguridad](https://github.com/enrolamiento/.github/blob/main/SECURITY.md).
